@@ -30,3 +30,34 @@ nav ul{
     padding: 20px;
     margin: 0;
 }
+
+nav ul a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: blueviolet;
+}
+
+section{
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(222, 198, 250);
+}
+section h2{
+    color: rgb(161, 86, 132);
+}
+
+section ul li{
+    margin: 8px 0;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(202, 145, 255);
+    color: white;
+    margin-top: 30px;
+}
